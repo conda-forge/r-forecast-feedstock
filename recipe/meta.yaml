@@ -1,4 +1,4 @@
-{% set version = "9.0.2" %}
+{% set version = "9.1.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/forecast_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/forecast/forecast_{{ version }}.tar.gz
-  sha256: 86dadffb846903b83fa6471d4e33d29e37435cc492641963a5b1daa925150653
+  sha256: 9b85a848485222a67d36dc0037d8e77c27dee5b07f25e85469f4172e3670856a
 
 build:
   number: 0
